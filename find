@@ -1,0 +1,6 @@
+number=int(input("enter a number \n"))
+correct_number = 1
+if number==correct_number:
+    print("you get the true number")
+else:
+    print("No, but the true number is 1")
